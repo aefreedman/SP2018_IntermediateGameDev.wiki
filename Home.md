@@ -19,6 +19,7 @@
  - Connect your GitHub account after you install the app
 
 6. Make a GitHub account
+ - Star this repository
 
 7. Make an [Itch.io](Itch.io) account
 
