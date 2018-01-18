@@ -43,8 +43,6 @@
 - [Unity Answers](http://answers.unity3d.com)
 - [Stack Overflow](http://stackoverflow.com)
 
-- class Slack https://nyuintermediatesp2017.slack.com
-
 ### GIT COLLABORATION PROCESS
 
 1. Commit and push your work on [your branch]
