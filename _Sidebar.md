@@ -16,6 +16,7 @@
 # FAQ
 
 * [[ProTips]]
+* [[Using Git, GitHub, and SourceTree]]
 
 # Lecture Resources
 
