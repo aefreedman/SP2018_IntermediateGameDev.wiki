@@ -20,6 +20,8 @@
 
 6. Make a GitHub account
 
+7. Make an [Itch.io](Itch.io) account
+
 
 ***
 
