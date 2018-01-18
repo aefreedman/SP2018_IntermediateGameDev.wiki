@@ -43,16 +43,6 @@
 - [Unity Answers](http://answers.unity3d.com)
 - [Stack Overflow](http://stackoverflow.com)
 
-### GIT COLLABORATION PROCESS
-
-1. Commit and push your work on [your branch]
-2. Right-click on your remote in the left sidebar, select "Fetch"
-3. Right-click on [REMOTE]/master, select "Merge [REMOTE]/master into [your branch]"
-4. Merge Conflicts may appear! Click on the merge conflicts and resolve them... you usually need to pick between the version in [your branch] or the version on [remote/master].
-5. Make sure the merge-commit is finished, and then push [your branch]
-6. Create a new Pull Request on GitHub.com
-7. Ask a group member to review your PR. NEVER APPROVE YOUR OWN PR!!!
-
 <!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
