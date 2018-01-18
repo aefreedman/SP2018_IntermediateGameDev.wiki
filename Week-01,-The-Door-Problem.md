@@ -1,25 +1,20 @@
 # WEEK 1 HOMEWORK, due Jan 30
-### complete handout "Intro to Code 4+5" (you'll get this in lab on Thurs)
+### A.) Complete handout "Intro to Code 4+5" (you'll get this in lab on Thurs)
+### B.) [Read Liz England's "The Door Problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/)
+  - address the following questions in one lucid (100 word) journal entry
+    - which sounds like the best job to you?
+    - which sounds like the worst?
+    - which sounds the weirdest?
+    - How is game development different from game design?
 
-### First, read Liz England's "The Door Problem" -- http://www.lizengland.com/blog/2014/04/the-door-problem/
-
-- which sounds like the best job to you?
-- which sounds like the worst?
-- which sounds the weirdest?
-- How is game development different from game design?
-
-### (address all of these questions in one lucid (100 word) journal entry)
-
-***
-ADD YOUR RESPONSES BELOW HERE
-***
+## ADD YOUR RESPONSES BELOW
 
 (example) Aaron: this is a great response blah blah blah blah blah blah blah I think this reading was great blah blah
 
-***
 
 ***
-### make a "poetic landscape"
+## C.) make a "poetic landscape"
+
 - using the Unity Terrain tool, make a landscape ([Unity manual + guide here](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html))
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
 - make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
