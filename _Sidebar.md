@@ -1,3 +1,5 @@
+# [[Home]]
+
 # Assignments
 
 * [[Week 01]]
