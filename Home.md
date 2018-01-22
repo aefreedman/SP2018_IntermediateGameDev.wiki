@@ -18,6 +18,7 @@
 5. [Download SourceTree](https://www.sourcetreeapp.com)
  - You will need to make an account
  - Connect your GitHub account after you install the app
+ - Latest version is `2.7`
 
 6. Make a GitHub account
  - Star this repository
