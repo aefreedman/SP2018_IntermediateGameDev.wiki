@@ -1,4 +1,4 @@
-# WEEK 4 homework, due Feb 21
+# WEEK 4 homework
 - prototype your midterm project, have progress to show... next Thursday, we will do playtests
 
 ***
