@@ -1,4 +1,4 @@
-# WEEK 5 HOMEWORK, due Feb 28
+# WEEK 5 HOMEWORK
 
 ## iterate on your midterm project
 - playtest on Tuesday
