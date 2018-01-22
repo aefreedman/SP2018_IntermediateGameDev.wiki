@@ -1,4 +1,4 @@
-# MIDTERM DELIVERABLE, due Monday, March 13th
+# MIDTERM DELIVERABLE
 - (functional!!!) WebGL player!!
 - have a title screen + list instructions + tell us the goal of the game? we should be able to play the game from start to finish without many questions
 - 3 paragraph writeup should be on your WebGL page... "post-partum" / post-mortems
