@@ -7,6 +7,7 @@
 
 2. [Download Unity](https://store.unity.com/download?ref=personal)
   - You should be using version `2017.3`
+  - Make sure to install WebGL build support
 
 3. [Create a JetBrains student account](https://www.jetbrains.com/student/)
   - Make sure to sign up using your @nyu.edu email
