@@ -23,3 +23,4 @@
 # Lecture Resources
 
 * [[Game Feel]]
+* [[Procedural Generation]]
