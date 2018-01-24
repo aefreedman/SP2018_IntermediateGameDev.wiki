@@ -1,4 +1,4 @@
-# WEEK 1 HOMEWORK, due Jan 30
+# WEEK 1 HOMEWORK
 ### A.) Complete handout "Intro to Code 4+5" (you'll get this in lab on Thurs)
 
 ### B.) Make an "empty" Itch.io project for your weekly devlog
