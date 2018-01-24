@@ -30,7 +30,7 @@
 
 ## D-alternate)
 
-- Instead of using the Terrain tool, create a scene that involves a door or the idea of a door, etc., in some important way.
+- Instead of using the Terrain tool, create a scene that involves a door or the idea of a door, etc., in some important way
 - All the other requirements still apply
 - Don't be cheeky
 
