@@ -15,6 +15,7 @@
     - How is game development different from game design?
   - Add your response to your Itch.io devlog
  - Make sure to include the week and topic in your devlog title
+ - Leave comments enabled
 
 ***
 ## D.) make a "poetic landscape"
