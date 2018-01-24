@@ -1,16 +1,23 @@
 # WEEK 1 HOMEWORK, due Jan 30
 ### A.) Complete handout "Intro to Code 4+5" (you'll get this in lab on Thurs)
 
-### B.) [Read Liz England's "The Door Problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/)
+### B.) Make an "empty" Itch.io project for your weekly devlog
+ - Give it a name
+ - Make sure it's set to public
+ - You don't need to edit the other settings, but feel free to add whatever you want
+ - Add the link to your devlog to [this page](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Devlogs)
+
+### C.) [Read Liz England's "The Door Problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/)
   - address the following questions in one lucid (100 word) devlog entry
     - which sounds like the best job to you?
     - which sounds like the worst?
     - which sounds the weirdest?
     - How is game development different from game design?
   - Add your response to your Itch.io devlog
+ - Make sure to include the week and topic in your devlog title
 
 ***
-## C.) make a "poetic landscape"
+## D.) make a "poetic landscape"
 
 - using the Unity Terrain tool, make a landscape ([Unity manual + guide here](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html))
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
