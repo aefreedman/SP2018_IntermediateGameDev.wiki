@@ -7,8 +7,7 @@
     - which sounds like the worst?
     - which sounds the weirdest?
     - How is game development different from game design?
-
-## Add your response to your Itch.io devlog
+  - Add your response to your Itch.io devlog
 
 ***
 ## C.) make a "poetic landscape"
