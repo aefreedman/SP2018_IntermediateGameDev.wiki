@@ -7,7 +7,7 @@
  - You don't need to edit the other settings, but feel free to add whatever you want
  - Add the link to your devlog to [this page](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Devlogs)
 
-### C.) [Read Liz England's "The Door Problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/)
+### C.) [Read Liz England's "The Door Problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) & respond with devlog (due before class)
   - address the following questions in one lucid (100 word) devlog entry
     - which sounds like the best job to you?
     - which sounds like the worst?
