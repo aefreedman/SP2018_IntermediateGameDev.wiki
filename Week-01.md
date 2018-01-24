@@ -2,7 +2,7 @@
 ### A.) Complete handout "Intro to Code 4+5" (you'll get this in lab on Thurs)
 
 ### B.) [Read Liz England's "The Door Problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/)
-  - address the following questions in one lucid (100 word) journal entry
+  - address the following questions in one lucid (100 word) devlog entry
     - which sounds like the best job to you?
     - which sounds like the worst?
     - which sounds the weirdest?
