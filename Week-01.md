@@ -28,6 +28,12 @@
 - static camera ONLY! no player controllers or input allowed
 - EXAMPLE: https://avvids.itch.io/poetic-landscape
 
+## D-alternate)
+
+- Instead of using the Terrain tool, create a scene that involves a door or the idea of a door, etc., in some important way.
+- All the other requirements still apply
+- Don't be cheeky
+
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
