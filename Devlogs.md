@@ -9,3 +9,5 @@ Emily: https://koonce.itch.io/develop-us
 Brett: https://bam547.itch.io/weekly-devlog
 
 Julia: https://juliadelmatto.itch.io/gamedevweeklydevlog
+
+Uti: https://agustinazulay.itch.io/intermediate-game-development
