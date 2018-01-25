@@ -19,3 +19,5 @@ Tyler: https://tjt288.itch.io/igd-devlog
 Val: https://valanars.itch.io/weekly-devlog
 
 Nina: https://ninatendo64.itch.io/dev
+
+John: https://johnwan.itch.io/week-01
