@@ -38,4 +38,4 @@
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
-Noah: https://doctorbagels.itch.io/poetic-landscape-3-die-harder
+Noah P: https://doctorbagels.itch.io/poetic-landscape-3-die-harder
