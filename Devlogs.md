@@ -13,3 +13,5 @@ Brett: https://bam547.itch.io/weekly-devlog
 Julia: https://juliadelmatto.itch.io/gamedevweeklydevlog
 
 Uti: https://agustinazulay.itch.io/intermediate-game-development
+
+Tyler: https://tjt288.itch.io/igd-devlog
