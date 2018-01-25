@@ -15,3 +15,5 @@ Julia: https://juliadelmatto.itch.io/gamedevweeklydevlog
 Uti: https://agustinazulay.itch.io/intermediate-game-development
 
 Tyler: https://tjt288.itch.io/igd-devlog
+
+Val: https://valanars.itch.io/weekly-devlog
