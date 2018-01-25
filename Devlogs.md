@@ -5,3 +5,5 @@ Noah: https://noeh.itch.io/intermediate-game-development-sp18?secret=pcUT254wn5s
 Isa:  https://isa10.itch.io/weekly-devlog
 
 Emily: https://koonce.itch.io/develop-us
+
+Brett: https://bam547.itch.io/weekly-devlog
