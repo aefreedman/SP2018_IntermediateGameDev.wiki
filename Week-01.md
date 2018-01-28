@@ -41,3 +41,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 Noah P: https://doctorbagels.itch.io/poetic-landscape-3-die-harder
 John: https://johnwan.itch.io/week-01-poetic-landscape
 Edgar: https://edgar11.itch.io/hw1-poetic-landscape
+Julia: https://juliadelmatto.itch.io/poetic-landscape
