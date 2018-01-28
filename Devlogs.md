@@ -21,3 +21,5 @@ Val: https://valanars.itch.io/weekly-devlog
 Nina: https://ninatendo64.itch.io/dev
 
 John: https://johnwan.itch.io/week-01
+
+Edgar: https://edgar11.itch.io/weekly-devlog
