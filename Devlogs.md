@@ -1,3 +1,6 @@
+* MAKE SURE YOU SET THE PROJECT TO PUBLIC
+* Use the devlog feature in the dashboard -- don't upload files
+
 (Link below)
 
 Noah Lee: https://noeh.itch.io/intermediate-game-development-sp18?secret=pcUT254wn5sgjx7GadexzR7DxNg
