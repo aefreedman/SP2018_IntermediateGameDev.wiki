@@ -30,3 +30,5 @@ Lianna: https://beezeecade.itch.io/intermediate-game-dev
 Edgar: https://edgar11.itch.io/weekly-devlog
 
 Aaron Lu: https://sartrexcamus.itch.io/devlogger/devlog/22536/week-1-an-entry-into-development-the-door-problem
+
+Brendy: https://thegroove.itch.io/brendys-weekly-devlog
