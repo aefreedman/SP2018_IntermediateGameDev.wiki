@@ -45,3 +45,4 @@ Julia: https://juliadelmatto.itch.io/poetic-landscape
 Valentine: https://valanars.itch.io/ass1
 Patrick: https://pog.itch.io/igd-assignment-1
 Aaron Lu: https://sartrexcamus.itch.io/poetic-landscape-it-really-makes-you-think
+Tyler: https://tjt288.itch.io/poetic-landscape-igd-week-1
