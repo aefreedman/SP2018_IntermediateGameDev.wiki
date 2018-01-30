@@ -25,7 +25,7 @@ Nina: https://ninatendo64.itch.io/dev
 
 John: https://johnwan.itch.io/week-01
 
-Lianna: https://beezeecade.itch.io/intermediate-game-dev
+Lianna: https://beezeecade.itch.io/weekly-devlog
 
 Edgar: https://edgar11.itch.io/weekly-devlog
 
