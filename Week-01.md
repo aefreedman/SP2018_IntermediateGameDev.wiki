@@ -44,3 +44,4 @@ Edgar: https://edgar11.itch.io/hw1-poetic-landscape
 Julia: https://juliadelmatto.itch.io/poetic-landscape
 Valentine: https://valanars.itch.io/ass1
 Patrick: https://pog.itch.io/igd-assignment-1
+Aaron Lu: https://sartrexcamus.itch.io/poetic-landscape-it-really-makes-you-think
