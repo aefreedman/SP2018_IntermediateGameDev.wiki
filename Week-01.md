@@ -49,3 +49,4 @@ Tyler: https://tjt288.itch.io/poetic-landscape-igd-week-1
 Brett: https://bam547.itch.io/poetic-landscape
 Uti: https://agustinazulay.itch.io/uti-azulay-poetic-landscape
 Lianna: https://beezeecade.itch.io/week-01-poetic-landscape
+Isa: https://isa10.itch.io/poetic-scene
