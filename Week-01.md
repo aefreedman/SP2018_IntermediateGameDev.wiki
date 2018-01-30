@@ -65,3 +65,5 @@ Isa: https://isa10.itch.io/poetic-scene
 Nina: https://ninatendo.itch.io/poetic-landslide
 
 Brendy: https://thegroove.itch.io/the-end-a-poetic-landscape
+
+Emily: https://koonce.itch.io/poetic-landscape
