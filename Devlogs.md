@@ -26,3 +26,5 @@ Nina: https://ninatendo64.itch.io/dev
 John: https://johnwan.itch.io/week-01
 
 Edgar: https://edgar11.itch.io/weekly-devlog
+
+Aaron Lu: https://sartrexcamus.itch.io/devlogger/devlog/22536/week-1-an-entry-into-development-the-door-problem
