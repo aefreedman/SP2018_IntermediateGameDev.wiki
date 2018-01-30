@@ -51,3 +51,4 @@ Uti: https://agustinazulay.itch.io/uti-azulay-poetic-landscape
 Lianna: https://beezeecade.itch.io/week-01-poetic-landscape
 Isa: https://isa10.itch.io/poetic-scene
 Nina: https://ninatendo64.itch.io/poetic-landslide
+Brendy: https://thegroove.itch.io/the-end-a-poetic-landscape
