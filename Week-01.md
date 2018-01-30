@@ -39,16 +39,29 @@
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
 Noah P: https://doctorbagels.itch.io/poetic-landscape-3-die-harder
+
 John: https://johnwan.itch.io/week-01-poetic-landscape
+
 Edgar: https://edgar11.itch.io/hw1-poetic-landscape
+
 Julia: https://juliadelmatto.itch.io/poetic-landscape
+
 Valentine: https://valanars.itch.io/ass1
+
 Patrick: https://pog.itch.io/igd-assignment-1
+
 Aaron Lu: https://sartrexcamus.itch.io/poetic-landscape-it-really-makes-you-think
+
 Tyler: https://tjt288.itch.io/poetic-landscape-igd-week-1
+
 Brett: https://bam547.itch.io/poetic-landscape
+
 Uti: https://agustinazulay.itch.io/uti-azulay-poetic-landscape
+
 Lianna: https://beezeecade.itch.io/week-01-poetic-landscape
+
 Isa: https://isa10.itch.io/poetic-scene
+
 Nina: https://ninatendo.itch.io/poetic-landslide
+
 Brendy: https://thegroove.itch.io/the-end-a-poetic-landscape
