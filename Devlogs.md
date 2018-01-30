@@ -1,3 +1,6 @@
+* MAKE SURE YOU SET THE PROJECT TO PUBLIC
+* Use the devlog feature in the dashboard -- don't upload files
+
 (Link below)
 
 Noah Lee: https://noeh.itch.io/intermediate-game-development-sp18?secret=pcUT254wn5sgjx7GadexzR7DxNg
@@ -22,4 +25,10 @@ Nina: https://ninatendo64.itch.io/dev
 
 John: https://johnwan.itch.io/week-01
 
+Lianna: https://beezeecade.itch.io/weekly-devlog
+
 Edgar: https://edgar11.itch.io/weekly-devlog
+
+Aaron Lu: https://sartrexcamus.itch.io/devlogger/devlog/22536/week-1-an-entry-into-development-the-door-problem
+
+Brendy: https://thegroove.itch.io/brendys-weekly-devlog
