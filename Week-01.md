@@ -38,7 +38,7 @@
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 ***
-Noah: https://noeh.itch.io/intermediate-game-development-sp18?secret=pcUT254wn5sgjx7GadexzR7DxNg
+Noah L: https://noeh.itch.io/igd-sp18-1-poetic-landscape
 
 Noah P: https://doctorbagels.itch.io/poetic-landscape-3-die-harder
 
