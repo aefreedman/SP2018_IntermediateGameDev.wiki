@@ -3,7 +3,7 @@
 
 (Link below)
 
-Noah Lee: https://noeh.itch.io/intermediate-game-development-sp18?secret=pcUT254wn5sgjx7GadexzR7DxNg
+Noah Lee: https://noeh.itch.io/igd-sp18-devlog
 
 Noah Perloff: https://doctorbagels.itch.io/weeklydevlog
 
