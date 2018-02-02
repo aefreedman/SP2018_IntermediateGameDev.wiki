@@ -1,4 +1,4 @@
-# WEEK 2 HOMEWORK, due Feb 7
+# WEEK 2 HOMEWORK
 
 ## REMINDER: download, install, and activate Maya 2017 before class on Thursday
 
