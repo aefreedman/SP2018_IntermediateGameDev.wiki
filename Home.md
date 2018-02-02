@@ -40,6 +40,8 @@
 - [MSDN C# Reference](https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
 - [The Nature of Code](http://natureofcode.com/book/) - Uses [Processing](http://processing.org) and Java, but the code is simple enough to transcribe to C# easily. [Chapter 1 - Vectors](http://natureofcode.com/book/chapter-1-vectors/) is a very good introduction to vectors and linear algebra in a programming context.
 - [Game Programming Patterns](http://gameprogrammingpatterns.com) - Most of the content in this book is too specific and beyond the scope of this class, but I add it here if you're curious.
+- [WikiWikiWeb](http://wiki.c2.com/?WikiWikiWeb) - The first and original Wiki, created by a bunch of nerds to talk about nerdy programming things
+  - See: [DesignPatternsBook](http://wiki.c2.com/?DesignPatternsBook)
 
 ## Community Answers
 - [Unity Answers](http://answers.unity3d.com)
