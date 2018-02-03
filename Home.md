@@ -25,8 +25,6 @@
 
 1. Make an [Itch.io](Itch.io) account
 
-***
-
 ## RESOURCES
 
 ### Quick Info
@@ -48,6 +46,10 @@
 
 - [Unity Answers](http://answers.unity3d.com)
 - [Stack Overflow](http://stackoverflow.com)
+
+### Other Stuff
+
+- [Unity Icons with Version Numbers](http://blog.demigiant.com/unity-icons/)
 
 <!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
