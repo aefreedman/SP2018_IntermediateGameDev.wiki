@@ -1,5 +1,12 @@
 # WEEK 3 HOMEWORK
 
+## References
+
+- [Unity Tutorials on Physics](https://unity3d.com/learn/tutorials/s/physics)
+- [You are the yellow marble](https://youtu.be/6pTpRop3aBE)
+- [3M Rube Goldberg machine](https://youtu.be/GEzcO3nfjZk)
+- [More ideas](https://youtu.be/6FzUx2EFk8s)
+
 ## Devlog: [10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS](http://10print.org/)
 
 - what qualities make for a "good" port in game development?
@@ -9,14 +16,21 @@
 ## Develop: a Rube Goldberg machine ([example](https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc))
 
 - 7+ phases (i.e. 7 dominos = 1 phase)
-- model at least 4 things in Maya, and use Mesh Colliders on them (e.g. model a funnel, or a pipe, or a curved ramp, etc)
-- include school-appropriate background music (but OK GO music is banned)
+- Include four models you created in Maya
+- Use use Mesh Colliders on your models (e.g. model a funnel, or a pipe, or a curved ramp, etc)
+- include school-appropriate background music
+  - Anything by OK GO is prohibited
+  - Prize for anyone who picks my favorite song of the week
 - no default Unity colors (no white cubes plz)
-- let the player start it by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
-- have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, e.g. ball falls into a basket and makes the text "THE END" appear... [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
-- re: the camera, choose an implementation:
-  - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen, no code
-  - (moderate) use a sequence of cameras, and use code to enable / disable cameras based on the Time.time or triggers
-  - (complex) choreograph camera(s) to move / rotate at certain times based on Time.time or triggers
+- no default Unity skybox
+- write code to start the RGM by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
+- have some kind of finale
+- use physics triggers to detect when something falls into place
+    - e.g. ball falls into a basket and makes the text "THE END" appear...
+    - See 3M RGM for an example
+  - See Unity tutorials linked above for help
+- Use a sequence of cameras
+- Use code to move the Main Camera between shots
+- Upload the project to a GitHub repository with an appropriate `.gitignore`
 
 add links to Goldberg WebGL players below here:
