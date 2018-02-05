@@ -1,4 +1,4 @@
-[2D Platformer Controller Demo](https://youtu.be/wGI2e3Dzk_w)
+[2D Platformer Controller Tutorial](https://unity3d.com/learn/tutorials/topics/2d-game-creation/intro-and-session-goals)
 
 # Quality of Life Shortcuts
 
