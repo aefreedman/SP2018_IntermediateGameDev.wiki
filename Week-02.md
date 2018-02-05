@@ -70,3 +70,4 @@ add links to your treasure hunt WebGL players below here
 ***
 
 Val: https://valanars.itch.io/ass2
+Edgar: https://edgar11.itch.io/hw2-treasurehunt
