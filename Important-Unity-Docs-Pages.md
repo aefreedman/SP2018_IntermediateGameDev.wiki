@@ -8,3 +8,4 @@
 * [Publishing Builds](https://docs.unity3d.com/Manual/PublishingBuilds.html)
 * [Console Window](https://docs.unity3d.com/Manual/Console.html)
 * [Positioning Game Objects](https://docs.unity3d.com/Manual/PositioningGameObjects.html)
+* [WebGL Player Settings](https://docs.unity3d.com/Manual/class-PlayerSettingsWebGL.html)
