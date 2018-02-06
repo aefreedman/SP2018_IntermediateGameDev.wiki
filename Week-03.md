@@ -22,7 +22,7 @@
 - what is an esoteric programming language? why do they exist?
 
 
-## Develop: a Rube Goldberg machine ([example](https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc))
+## Develop: a Rube Goldberg machine ([example](https://eerin.itch.io/gamedev-rube-goldberg-machine?secret=19ZVcscVrySZJn6xEgZbX9Khhpo))
 
 - 7+ phases (i.e. 7 dominos = 1 phase)
 - Include four models you created in Maya
