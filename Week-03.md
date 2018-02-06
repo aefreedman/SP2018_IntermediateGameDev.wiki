@@ -9,6 +9,11 @@
 
 ## Devlog: [Architecture, Performance, and Games](http://gameprogrammingpatterns.com/architecture-performance-and-games.html) <-- Do this one
 
+- In your words, what is software architecture, and how do you think about it in relation to making a game in Unity?
+- What is your primary goal when prototyping, and how does that conflict with "best practices" for software architecture?
+- What is decoupling, and why is it essential to software architecture?
+- Present an example of your own code and explain how you could apply one of the concepts found in the chapter (decoupling, flexibility, simplicity, abstraction, etc.)
+
 (Questions coming)
 
 ## (Old) Devlog: [10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS](http://10print.org/)
