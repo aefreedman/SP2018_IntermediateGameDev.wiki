@@ -75,3 +75,4 @@ Edgar: https://edgar11.itch.io/hw2-treasurehunt
 
 Noah P: https://doctorbagels.itch.io/breakdancing-simulator-2011-the-treasure-hunt-saga
 
+Julia: https://juliadelmatto.itch.io/treasure-hunt
