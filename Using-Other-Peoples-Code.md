@@ -21,17 +21,16 @@ Your second instinct should be to log an issue in this repository's issue tracke
 
 During this class, if you find yourself copying code from somewhere else make sure to ask the following questions:
 
-- Do I trust the source of this information? 
+- Do I trust the source of this information?
 - Do I understand what this code *actually* does?
-    - Example: Am I sure I'm actually writing a save file and not deleting my operating system?
+  - Example: Am I sure I'm actually writing a save file and not deleting my operating system?
 - Do I even need to implement this feature?
 - Is there something more important to do first (that I have at least a vague idea of how to implement)?
-
 - Does Unity or C# already provide an implementation of this feature and I simply neglected to look in the manual?
 - Will implementing this code in my game cause me more problems later?
 - Is there a better way to implement this feature?
 - Did I check if I have permission to use this code?
-    - If I have permission to use this code, did I attribute it?
+  - If I have permission to use this code, did I attribute it?
 
 ## Guidelines
 
