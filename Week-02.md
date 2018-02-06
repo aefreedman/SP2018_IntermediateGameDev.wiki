@@ -83,6 +83,8 @@ Brett (Play in Fullscreen): https://bam547.itch.io/the-disco-treasure-hunt
 
 Aaron: https://sartrexcamus.itch.io/you-are-a-fucking-donut
 
+Noah : L https://noeh.itch.io/igd-sp18-2-treasure-hunt
+
 Uti: https://agustinazulay.itch.io/intermediate-game-dev-treasure-hunt
 
 Nina: https://ninatendo.itch.io/thot-hunt
