@@ -7,11 +7,17 @@
 - [3M Rube Goldberg machine](https://youtu.be/GEzcO3nfjZk)
 - [More ideas](https://youtu.be/6FzUx2EFk8s)
 
-## Devlog: [10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS](http://10print.org/)
+## Devlog: [Architecture, Performance, and Games](http://gameprogrammingpatterns.com/architecture-performance-and-games.html) <-- Do this one
+
+(Questions coming)
+
+## (Old) Devlog: [10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS](http://10print.org/)
+(Don't do this one but if you already did it, that's fine)
 
 - what qualities make for a "good" port in game development?
 - describe one change the authors made to port 10PRINT to a different platform, and why they did that
 - what is an esoteric programming language? why do they exist?
+
 
 ## Develop: a Rube Goldberg machine ([example](https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc))
 
