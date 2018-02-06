@@ -14,8 +14,6 @@
 - What is decoupling, and why is it essential to software architecture?
 - Present an example of your own code and explain how you could apply one of the concepts found in the chapter (decoupling, flexibility, simplicity, abstraction, etc.)
 
-(Questions coming)
-
 ## (Old) Devlog: [10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS](http://10print.org/)
 (Don't do this one but if you already did it, that's fine)
 
