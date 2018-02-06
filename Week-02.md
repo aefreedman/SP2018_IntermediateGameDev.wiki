@@ -88,3 +88,5 @@ Uti: https://agustinazulay.itch.io/intermediate-game-dev-treasure-hunt
 Nina: https://ninatendo.itch.io/thot-hunt
 
 Tyler: https://tjt288.itch.io/treasure-hunt-igd-week-2
+
+Isa: https://isa10.itch.io/messy-desk-treasure-hunt
