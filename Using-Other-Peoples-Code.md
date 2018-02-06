@@ -13,7 +13,11 @@ You will most likely have the urge to find code online in the following situatio
 - You're trying to mimick behavior found in some other game
 - You have a bug and everything is breaking and you're about to throw your computer out of the window
 
-### Checklist
+Your first instinct should be to check the Unity manual and the MSDN C# reference before Googling it.
+
+Your second instinct should be to log an issue in this repository's issue tracker detailing your problem if finding a solution takes longer than a few minutes. Chances are one of your classmates has already encountered the problem, or will encounter it eventually.
+
+## Checklist
 
 During this class, if you find yourself copying code from somewhere else make sure to ask the following questions:
 
