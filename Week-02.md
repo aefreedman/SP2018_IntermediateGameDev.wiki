@@ -94,3 +94,5 @@ Tyler: https://tjt288.itch.io/treasure-hunt-igd-week-2
 Isa: https://isa10.itch.io/messy-desk-treasure-hunt
 
 Emily: https://koonce.itch.io/beet-it
+
+Patrick: https://pog.itch.io/week-2-treasure-hunt
