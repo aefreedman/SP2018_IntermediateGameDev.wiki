@@ -6,6 +6,7 @@
 - [You are the yellow marble](https://youtu.be/6pTpRop3aBE)
 - [3M Rube Goldberg machine](https://youtu.be/GEzcO3nfjZk)
 - [More ideas](https://youtu.be/6FzUx2EFk8s)
+- [How do I speed up my game?](https://docs.unity3d.com/Manual/TimeFrameManagement.html) see Time Scale
 
 ## Devlog: [Architecture, Performance, and Games](http://gameprogrammingpatterns.com/architecture-performance-and-games.html) <-- Do this one
 
