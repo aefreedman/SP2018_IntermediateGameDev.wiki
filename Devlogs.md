@@ -34,3 +34,5 @@ Aaron Lu: https://sartrexcamus.itch.io/devlogger/devlog/22536/week-1-an-entry-in
 Brendy: https://thegroove.itch.io/brendys-weekly-devlog
 
 Hobo: https://slurpy.itch.io/devlog
+
+Patrick Perkins: https://pog.itch.io/weeklydevlog
