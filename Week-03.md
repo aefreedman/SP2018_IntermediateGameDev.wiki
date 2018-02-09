@@ -38,8 +38,7 @@
     - e.g. ball falls into a basket and makes the text "THE END" appear...
     - See 3M RGM for an example
   - See Unity tutorials linked above for help
-- Use a sequence of cameras
-- Use code to move the Main Camera between shots
+- Use a sequence of cameras and use code to change the Main Camera
 - Upload the project to a GitHub repository with an appropriate `.gitignore`
 
 add links to Goldberg WebGL players below here:
