@@ -48,3 +48,5 @@ Val: https://valanars.itch.io/ass3
 Julia: https://juliadelmatto.itch.io/rube-goldberg
 
 Edgar: https://edgar11.itch.io/hw3-rube-goldberg-machine
+
+John: https://johnwan.itch.io/rude-boi-machine
