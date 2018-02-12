@@ -57,3 +57,5 @@ Noah P: https://doctorbagels.itch.io/rube-goldberg-was-an-asshole
 other noah: https://noeh.itch.io/pube-goldbutt
 
 Isa: https://isa10.itch.io/rubegb
+
+Tyler: https://tjt288.itch.io/rube-goldberg-machine-igd-week-3
