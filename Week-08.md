@@ -1,4 +1,4 @@
-# WEEK 8 HOMEWORK, due 3/28
+# WEEK 8 HOMEWORK
 ### [Proc Gen Demo](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Procedural-Generation)
 ### [code from class](https://github.com/radiatoryang/spring2017_intermediate/tree/master/week08_instantiation/Assets/scripts)
 # JOURNAL
