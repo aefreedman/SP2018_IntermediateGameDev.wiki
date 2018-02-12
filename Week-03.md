@@ -56,4 +56,4 @@ Noah P: https://doctorbagels.itch.io/rube-goldberg-was-an-asshole
 
 other noah: https://noeh.itch.io/pube-goldbutt
 
-https://isa10.itch.io/rubegb
+Isa: https://isa10.itch.io/rubegb
