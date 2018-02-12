@@ -59,3 +59,5 @@ other noah: https://noeh.itch.io/pube-goldbutt
 Isa: https://isa10.itch.io/rubegb
 
 Tyler: https://tjt288.itch.io/rube-goldberg-machine-igd-week-3
+
+nina: https://ninatendo.itch.io/shitty 
