@@ -1,4 +1,4 @@
-# WEEK 9 HOMEWORK, due 4/4
+# WEEK 9 HOMEWORK
 - identify 4 directions / systems / features... **assign task cards on your GitHub repo's "Projects" tab!**
 - prototype your task in Unity... **WORK ONLY ON YOUR PERSONAL BRANCH, DO NOT WORK ON "MASTER" BRANCH**
 - one way to think of your prototyping directions:
