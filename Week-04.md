@@ -1,6 +1,6 @@
 # Week 4 Homework
 
-- The devlog described in the devlog section
+- The devlog described in the (devlog)[#devblog] section
 - Upload a working prototype of your [midterm ](#midterm-details) to a new Itch.io project
 - What do I need to put in the prototype? See [details](#first-prototype-expectations) below
 - [Link to your project and repo](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Midterms)
