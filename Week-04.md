@@ -2,7 +2,7 @@
 
 - The devlog described in the devlog section
 - Upload a working prototype of your midterm to a new Itch.io project
-- Link to your project and repo
+- [Link to your project and repo](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Midterms)
 - Use version control _from the beginning_
 - Push your repo to a new GitHub repository
 
@@ -16,7 +16,7 @@ I also recommend using sketches or other examples for your own benefit.
 
 # Project Links
 
-Put your projects and GitHub repo links on [Midterms]()
+Put your projects and GitHub repo links on [Midterms](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Midterms)
 
 # Midterm Details
 
