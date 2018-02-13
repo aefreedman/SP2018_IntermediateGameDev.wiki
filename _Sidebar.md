@@ -18,6 +18,7 @@
 # Projects
 
 * [[Midterms]]
+* [[Midterm rubric]]
 
 # FAQ
 
