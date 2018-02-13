@@ -2,6 +2,7 @@
 
 - The devlog described in the devlog section
 - Upload a working prototype of your midterm to a new Itch.io project
+  - With or without models, create a prototype of your world with the player controller
 - [Link to your project and repo](https://github.com/aefreedman/SP2018_IntermediateGameDev/wiki/Midterms)
 - Use version control _from the beginning_
 - Push your repo to a new GitHub repository
