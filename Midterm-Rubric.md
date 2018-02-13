@@ -1,5 +1,7 @@
 # Midterm Rubric (20 pts.)
 
+Remember that your weekly checkins & progress on your project will go towards your Homework grade.
+
 ## Models - 5 pts
 
 * Fully implemented three models using Maya & Substance painter
