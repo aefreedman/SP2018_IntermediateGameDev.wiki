@@ -7,6 +7,8 @@
 - Use version control _from the beginning_
 - Push your repo to a new GitHub repository
 
+### Send me a message on Slack when you turn in your prototype
+
 *We will playtest your prototypes in class next week!*
 
 ## First prototype expectations
