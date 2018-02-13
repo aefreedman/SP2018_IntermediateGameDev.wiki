@@ -15,6 +15,10 @@
 * [[Week 11]]
 * [[Week 14]]
 
+# Projects
+
+* [[Midterms]]
+
 # FAQ
 
 * [[Using Other Peoples Code]]
