@@ -2,10 +2,9 @@
 
 - The devlog described in the devlog section
 - Upload a working prototype of your midterm to a new Itch.io project
-- Add a link to the project below
+- Link to your project and repo
 - Use version control _from the beginning_
 - Push your repo to a new GitHub repository
-- Link to your repo below
 
 *We will playtest your prototypes in class next week!*
 
