@@ -16,3 +16,5 @@ Uti: https://github.com/corduroyqueen/gamedevmidterm and https://agustinazulay.i
 Isa: https://isa10.itch.io/midterm-prototype  &   https://github.com/isadeu/BunMidterm
  
 Edgar: https://edgar11.itch.io/midterm-chic-a-cheddar & https://github.com/togepi666/Midterm
+
+Noah: https://github.com/DoctorBagels/GameDevMidterm & https://doctorbagels.itch.io/midterm-prototype-subway-simulator
