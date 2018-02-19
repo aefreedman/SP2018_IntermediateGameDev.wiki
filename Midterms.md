@@ -19,3 +19,5 @@ Edgar: https://edgar11.itch.io/midterm-chic-a-cheddar & https://github.com/togep
 
 Noah: https://github.com/DoctorBagels/GameDevMidterm & 
 https://doctorbagels.itch.io/midterm-prototype-subway-simulator
+
+Hobo: https://slurpy.itch.io/midterm-prototype & https://github.com/TehSlurpy/intdevmidterm
