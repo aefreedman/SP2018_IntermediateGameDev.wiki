@@ -14,3 +14,5 @@ Aaron: https://sartrexcamus.itch.io/week-4-dont-lose-it-all || https://github.co
 Uti: https://github.com/corduroyqueen/gamedevmidterm and https://agustinazulay.itch.io/autobiographical-game-first-prototype
 
 Isa: https://isa10.itch.io/midterm-prototype  &   https://github.com/isadeu/BunMidterm
+ 
+Edgar: https://edgar11.itch.io/midterm-chic-a-cheddar & https://github.com/togepi666/Midterm
