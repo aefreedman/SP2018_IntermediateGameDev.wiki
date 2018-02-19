@@ -10,3 +10,5 @@ John: https://johnwan.itch.io/prototype-of-walking-again-simulator &&
 Tyler: https://tjt288.itch.io/igd-midterm & https://github.com/tjt288/IGD-Midterm
 
 Aaron: https://sartrexcamus.itch.io/week-4-dont-lose-it-all || https://github.com/Duanger/DerivativeWork-
+
+Uti: https://github.com/corduroyqueen/gamedevmidterm and https://agustinazulay.itch.io/autobiographical-game-first-prototype
