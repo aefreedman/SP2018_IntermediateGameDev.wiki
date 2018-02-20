@@ -21,3 +21,5 @@ Noah: https://github.com/DoctorBagels/GameDevMidterm &
 https://doctorbagels.itch.io/midterm-prototype-subway-simulator
 
 Hobo: https://slurpy.itch.io/midterm-prototype & https://github.com/TehSlurpy/intdevmidterm
+
+Patrick: https://pog.itch.io/midterm-dislocation & https://github.com/pogperk/IGDmidterm
