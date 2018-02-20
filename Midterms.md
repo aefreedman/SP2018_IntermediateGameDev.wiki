@@ -23,3 +23,5 @@ Hobo: https://slurpy.itch.io/midterm-prototype & https://github.com/TehSlurpy/in
 Patrick: https://pog.itch.io/midterm-dislocation & https://github.com/pogperk/IGDmidterm
 
 Lianna: https://beezeecade.itch.io/midterm-idea & https://github.com/Beezeecade/Nomad
+
+Noah2: https://github.com/nl1536/igdsp18midterm
