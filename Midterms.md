@@ -3,7 +3,7 @@ Julia - https://juliadelmatto.itch.io/midterm-prototype & https://github.com/jul
 Val: https://valanars.itch.io/ass4  &  https://github.com/valanars/devmidterm
 
 John: https://johnwan.itch.io/prototype-of-walking-again-simulator &&
-  https://github.com/JohnWubdub/WalkingAgainSim/commits/master
+  https://github.com/JohnWubdub/WalkingSim
 
 Tyler: https://tjt288.itch.io/igd-midterm & https://github.com/tjt288/IGD-Midterm
 
