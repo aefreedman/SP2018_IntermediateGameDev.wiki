@@ -10,6 +10,8 @@ Add a 200+ word post to your devlog detailing your progress on your midterm.
 
 ## Iterate on your Midterm
 
+### Send me a message on slack when you have updated your build
+
 __Playtest next week in class__
 
 ### Your goal for the next iteration
@@ -37,5 +39,3 @@ During this week you also need to start getting ready to implement your art pass
 - You should expect to spend 1-2 hours on your models
   - You're going to use them later in your game, anyways
 - They don't need to be perfect
-
-### Send me a message on slack when you have updated your build
