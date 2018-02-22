@@ -25,3 +25,5 @@ Patrick: https://pog.itch.io/midterm-dislocation & https://github.com/pogperk/IG
 Lianna: https://beezeecade.itch.io/midterm-idea & https://github.com/Beezeecade/Nomad
 
 Noah2: https://noeh.itch.io/it-bad && https://github.com/nl1536/igdsp18midterm
+
+Brett: https://bam547.itch.io/midterm-game && https://github.com/bam4/Midterm
