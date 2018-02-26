@@ -1,3 +1,15 @@
+# Using Windows and can't login?
+
+If you’re using *Windows* and you’re having log-in problems using git/sourcetree and none of the above fixes it, open a terminal window by pressing the `Terminal` button in the top right corner of SourceTree and enter the command
+
+`git config --system --unset credential.helper` 
+
+and then enter 
+
+`git push origin master`
+
+#
+
 https://confluence.atlassian.com/bitbucket/tutorials-755338051.html
 
 ### GIT COLLABORATION PROCESS
