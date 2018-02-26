@@ -28,4 +28,4 @@ Noah2: https://noeh.itch.io/it-bad && https://github.com/nl1536/int-dev_midterm
 
 Brett: https://bam547.itch.io/midterm-game && https://github.com/bam4/Midterm
 
-Emily: https://github.com/koonce/DevelopUsAll
+Emily: https://github.com/koonce/DevelopUsAll & https://koonce.itch.io/thank-you-five
