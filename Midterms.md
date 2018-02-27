@@ -26,6 +26,6 @@ Lianna: https://beezeecade.itch.io/midterm-idea & https://github.com/Beezeecade/
 
 Noah2: https://noeh.itch.io/igd-sp18-4-midterm-iteration && https://github.com/nl1536/int-dev_midterm
 
-Brett: https://bam547.itch.io/midterm-game && https://github.com/bam4/Midterm
+Brett: https://bam547.itch.io/midterm-game && https://github.com/bam4/Intermediate_Game_MT_D2
 
 Emily: https://github.com/koonce/DevelopUsAll & https://koonce.itch.io/thank-you-five
