@@ -1,6 +1,6 @@
 Julia - https://juliadelmatto.itch.io/midterm-prototype & https://github.com/juliadelmatto/Midterm
 
-Val: https://valanars.itch.io/prototype  &  https://github.com/valanars/devmidterm
+Val: https://valanars.itch.io/midterm  &  https://github.com/valanars/devmidterm
 
 John: https://johnwan.itch.io/prototype-of-walking-again-simulator &&
   https://github.com/JohnWubdub/WalkingSim
