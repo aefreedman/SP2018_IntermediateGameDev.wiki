@@ -15,3 +15,4 @@
 add links to GitHub repos + WebGL tech demos below here:
 ***
 
+val: https://valanars.itch.io/ass8 ; https://github.com/valanars/procgenassignment
