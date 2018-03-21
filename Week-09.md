@@ -11,12 +11,3 @@
 * implementation (does this even work?) (e.g. tech demos, isolated game systems, stress test, etc)
 
 ## no WebGL build required this week
-
-# FINAL PROJECT BRIEF:
-- in groups of 4, make a short 1 or 2 player WebGL game about **an internet meme / aspect of internet culture**
-    - uses 3D assets
-    - keyboard and/or mouse only
-    - designed for public consumption
-    - 2-5 minutes per playthrough (keep it small and short)
-- the meme must be school-appropriate, real, not-fascist, and, uh, "good" ("dank")
-- your game design should engage with the essence of the meme / what ___ means in internet culture

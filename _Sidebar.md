@@ -19,6 +19,7 @@
 
 * [[Midterms]]
 * [[Midterm rubric]]
+* [[Final]]
 
 # FAQ
 
