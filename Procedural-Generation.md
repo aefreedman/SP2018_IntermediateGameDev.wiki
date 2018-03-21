@@ -13,7 +13,7 @@ Make a simple flat cube (scale: 5, 1, 5) and convert it into a [prefab](http://d
 
 # STEP 2) Make a new script called `Pathmaker.cs`
 
-More info on [instantiation](http://docs.unity3d.com/Manual/InstantiatingPrefabs.html)
+>More info on [instantiation](http://docs.unity3d.com/Manual/InstantiatingPrefabs.html)
 
 ```C#
 // put this on a small sphere, it will drop a "breadcrumb" trail of floor tiles
@@ -86,9 +86,7 @@ Code your generator so that all the Pathmakers can only spawn a grand total of 5
   * Display the name of your generator on the `Canvas`
   * Tell us that we can press `R` to reset the generator
 
-***
-
-# bonus optional tasks if you want to do more
+# Bonus optional tasks if you want to do more
 
 * (intermediate) position the camera to center itself based on your generated world
   * One way: track the highest and lowest X and Y values of all of your tiles and point your camera at the midpoint
