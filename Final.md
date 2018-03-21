@@ -1,5 +1,3 @@
-# FINAL PROJECT
-
 * Team size:  4
 * Platform: WebGL on Itch.io
 * Theme: Internet meme or internet culture
