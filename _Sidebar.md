@@ -27,6 +27,7 @@
 * [[ProTips]]
 * [[Important Unity Docs Pages]]
 * [[Using Git, GitHub, and SourceTree]]
+* [[CollaboratingOnGit]]
 
 # Lecture Resources
 
