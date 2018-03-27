@@ -20,6 +20,7 @@
 * [[Midterms]]
 * [[Midterm rubric]]
 * [[Final]]
+* [[Final-Repos]]
 
 # FAQ
 
