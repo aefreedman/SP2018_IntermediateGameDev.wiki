@@ -1,4 +1,10 @@
+# WEEK 10
 
-# WEEK 10 HOMEWORK, due 4/11
-- did you have a kinda-together prototype ready on Thursday 4/6?... if you didn't, you should be kind of worried
-- have a working "integrated systems" prototype ready for playtest on Thursday 4/13
+## Homework
+
+1. Have a working prototype build ready by 4/5
+1. Playtest your game at Playtest Thursday on 4/5
+
+### Upcoming
+
+1. Have a working "integrated systems" prototype ready for playtest on Thursday 4/13 (Week 11)
