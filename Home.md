@@ -50,6 +50,9 @@
 ### Other Stuff
 
 - [Unity Icons with Version Numbers](http://blog.demigiant.com/unity-icons/)
+- [PrototypingKit](https://github.com/aefreedman/UnityPrototypingKit)
+  - An old repo with some useful Unity scripts
+  - Some scripts may be outdated or just bad -- your mileage may vary
 
 <!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
