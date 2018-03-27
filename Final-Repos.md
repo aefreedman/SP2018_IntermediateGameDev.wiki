@@ -4,3 +4,5 @@ _Add links to your repos below_
 Val, Isa, Tyler, John Group: https://github.com/JohnWubdub/Final_Project
 
 Patrick & Hobo - https://github.com/pogperk/IDGFinal
+
+Brett, Julia, Noah, Uti: https://github.com/corduroyqueen/gamedevfinal
