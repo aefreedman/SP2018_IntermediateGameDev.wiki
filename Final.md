@@ -9,3 +9,5 @@
   * 2-5 minutes per playthrough (keep it small and short)
   * the meme must be school-appropriate, real, not-fascist, and, uh, "good" ("dank")
   * your game design should engage with the essence of the meme / what ___ means in internet culture
+* Approved Plugins/Addons
+  * TextMesh Pro
