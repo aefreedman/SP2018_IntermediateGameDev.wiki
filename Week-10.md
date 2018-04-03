@@ -4,6 +4,10 @@
 
 1. Have a working prototype build ready by 4/5
 1. Playtest your game at Playtest Thursday on 4/5
+    * Take notes
+    * Take notes
+    * No, really, take notes
+    * It's part of your homework for next week
 
 ### Upcoming
 
