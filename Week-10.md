@@ -11,4 +11,5 @@
 
 ### Upcoming
 
+1. Playtest in class next week
 1. Have a working "integrated systems" prototype ready for playtest on Thursday 4/13 (Week 11)
