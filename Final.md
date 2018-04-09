@@ -13,4 +13,4 @@
   * TextMesh Pro
 
 *Link to Games
-*Aaron, Edgar, Emily, Noah: https://edgar11.itch.io/nsgay
+*Aaron, Edgar, Emily, Noah:  https://edgar11.itch.io/nsgay
