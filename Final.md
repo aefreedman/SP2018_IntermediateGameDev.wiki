@@ -11,3 +11,6 @@
   * your game design should engage with the essence of the meme / what ___ means in internet culture
 * Approved Plugins/Addons
   * TextMesh Pro
+
+*Link to Games
+*Aaron, Edgar, Emily, Noah: https://edgar11.itch.io/nsgay
