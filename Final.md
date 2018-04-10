@@ -12,6 +12,7 @@
 * Approved Plugins/Addons
   * TextMesh Pro
 
+John, Isa, Val, Tyler: https://johnwan.itch.io/prototyep
 
 Aaron, Edgar, Emily, Noah:  https://edgar11.itch.io/nsgay
 
