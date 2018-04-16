@@ -11,11 +11,3 @@
   * your game design should engage with the essence of the meme / what ___ means in internet culture
 * Approved Plugins/Addons
   * TextMesh Pro
-
-John, Isa, Val, Tyler: https://johnwan.itch.io/prototyep
-
-Aaron, Edgar, Emily, Noah:  https://edgar11.itch.io/nsgay
-
-Brett, Julia, Noah, Uti: https://agustinazulay.itch.io/planking-game-first-prototype
-
-Patrick, Hobo, Lianna: https://pog.itch.io/nothing-personal
