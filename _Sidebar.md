@@ -34,5 +34,6 @@
 
 * [[Game Feel]]
 * [[Procedural Generation]]
+* [[Intro to Shadergraph]]
 
 # [[Devlogs]]
