@@ -4,6 +4,8 @@
 
 __Playtest next week in class__
 
+## Devlog on progress
+
 ### Art Pass
 
 - Start with gameplay critical assets first
