@@ -22,8 +22,6 @@ Hobo: https://slurpy.itch.io/midterm-prototype & https://github.com/TehSlurpy/in
 
 Patrick: https://pog.itch.io/midterm-dislocation & https://github.com/pogperk/IGDmidterm
 
-Lianna: https://beezeecade.itch.io/midterm-idea & https://github.com/Beezeecade/Nomad
-
 Noah2: https://noeh.itch.io/igd-sp18-4-midterm-iteration && https://github.com/nl1536/int-dev_midterm
 
 Brett: https://bam547.itch.io/midterm-game && https://github.com/bam4/Intermediate_Game_MT_D2
